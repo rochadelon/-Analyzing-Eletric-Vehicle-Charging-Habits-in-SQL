@@ -1,4 +1,12 @@
 {
   "image": "mcr.microsoft.com/devcontainers/universal:2",
-  "features": {"ghcr.io/itsmechlark/features/postgresql:1": {}}
+  "features": {
+    "ghcr.io/itsmechlark/features/postgresql:1": {
+      "version": "16",           
+      "database": "charging_sessions",    
+      "user": "1234",      
+      "password": "1234", 
+      "port": 5432               
+    }
+  }
 }
