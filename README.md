@@ -1,4 +1,5 @@
 # EV Charging Stations Analysis
+<img width="1024" height="1024" alt="generated-image (4)" src="https://github.com/user-attachments/assets/bc9c3e18-7a4c-46ff-911f-cc060a095c41" />
 
 ## Project Overview
 
